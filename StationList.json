@@ -10,7 +10,7 @@ json
       { "name": "BBC Radio 1Xtra",  "freq": "98.2 MHz",  "url": "http://akamaized.net" },
       { "name": "BBC Radio 2",      "freq": "88.1 MHz",  "url": "http://akamaized.net" },
       { "name": "BBC Radio 3",      "freq": "90.3 MHz",  "url": "http://akamaized.net" },
-      { "name": "BBC Radio 4 FM",   "freq": "92.5 MHz",  "url": "http://akamaized.net" },
+      { "name": "BBC Radio 4 FM",   "freq": "92.5 MHz",  "url": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_low_sbr_v1/ak/bbc_radio_fourfm.m3u8" },
       { "name": "BBC Radio 4 Extra","freq": "93.2 MHz",  "url": "http://akamaized.net" },
       { "name": "BBC Radio 5 Live", "freq": "94.0 MHz",  "url": "http://akamaized.net" },
       { "name": "BBC 5 Sports Xtra","freq": "94.8 MHz",  "url": "http://akamaized.net" },
