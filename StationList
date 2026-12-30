@@ -1,0 +1,75 @@
+json
+{
+  "header": {
+    "date": "2026-12-30",
+    "version": "1.0"
+  },
+  "bands": {
+    "FM": [
+      { "name": "BBC Radio 1",      "freq": "97.6 MHz",  "url": "http://akamaized.net" },
+      { "name": "BBC Radio 1Xtra",  "freq": "98.2 MHz",  "url": "http://akamaized.net" },
+      { "name": "BBC Radio 2",      "freq": "88.1 MHz",  "url": "http://akamaized.net" },
+      { "name": "BBC Radio 3",      "freq": "90.3 MHz",  "url": "http://akamaized.net" },
+      { "name": "BBC Radio 4 FM",   "freq": "92.5 MHz",  "url": "http://akamaized.net" },
+      { "name": "BBC Radio 4 Extra","freq": "93.2 MHz",  "url": "http://akamaized.net" },
+      { "name": "BBC Radio 5 Live", "freq": "94.0 MHz",  "url": "http://akamaized.net" },
+      { "name": "BBC 5 Sports Xtra","freq": "94.8 MHz",  "url": "http://akamaized.net" },
+      { "name": "BBC 6 Music",      "freq": "95.5 MHz",  "url": "http://akamaized.net" },
+      { "name": "BBC Asian Network","freq": "96.4 MHz",  "url": "http://akamaized.net" },
+      { "name": "BBC World Service","freq": "99.1 MHz",  "url": "http://akamaized.net" },
+      { "name": "BBC Cambridgeshire","freq": "96.0 MHz", "url": "http://akamaized.net" },
+      { "name": "Classic FM",       "freq": "100.1 MHz", "url": "" },
+      { "name": "LBC UK",           "freq": "97.3 MHz",  "url": "m" },
+      { "name": "FM Slot 15",       "freq": "101.5 MHz", "url": "" },
+      { "name": "FM Slot 16",       "freq": "102.4 MHz", "url": "" },
+      { "name": "FM Slot 17",       "freq": "103.6 MHz", "url": "" },
+      { "name": "FM Slot 18",       "freq": "104.9 MHz", "url": "" },
+      { "name": "FM Slot 19",       "freq": "106.2 MHz", "url": "" },
+      { "name": "FM Slot 20",       "freq": "107.8 MHz", "url": "" }
+    ],
+    "MW": [
+      { "name": "MW Slot 01", "freq": "558 kHz",  "url": "" },
+      { "name": "MW Slot 02", "freq": "603 kHz",  "url": "" },
+      { "name": "MW Slot 03", "freq": "648 kHz",  "url": "" },
+      { "name": "MW Slot 04", "freq": "693 kHz",  "url": "" },
+      { "name": "MW Slot 05", "freq": "720 kHz",  "url": "" },
+      { "name": "MW Slot 06", "freq": "774 kHz",  "url": "" },
+      { "name": "MW Slot 07", "freq": "828 kHz",  "url": "" },
+      { "name": "MW Slot 08", "freq": "882 kHz",  "url": "" },
+      { "name": "MW Slot 09", "freq": "909 kHz",  "url": "" },
+      { "name": "MW Slot 10", "freq": "963 kHz",  "url": "" },
+      { "name": "MW Slot 11", "freq": "999 kHz",  "url": "" },
+      { "name": "MW Slot 12", "freq": "1053 kHz", "url": "" },
+      { "name": "MW Slot 13", "freq": "1089 kHz", "url": "" },
+      { "name": "MW Slot 14", "freq": "1152 kHz", "url": "" },
+      { "name": "MW Slot 15", "freq": "1215 kHz", "url": "" },
+      { "name": "MW Slot 16", "freq": "1260 kHz", "url": "" },
+      { "name": "MW Slot 17", "freq": "1332 kHz", "url": "" },
+      { "name": "MW Slot 18", "freq": "1413 kHz", "url": "" },
+      { "name": "MW Slot 19", "freq": "1458 kHz", "url": "" },
+      { "name": "MW Slot 20", "freq": "1548 kHz", "url": "" }
+    ],
+    "LW": [
+      { "name": "BBC Radio 4 LW", "freq": "198 kHz", "url": "http://akamaized.net" },
+      { "name": "LW Slot 02",     "freq": "153 kHz", "url": "" },
+      { "name": "LW Slot 03",     "freq": "162 kHz", "url": "" },
+      { "name": "LW Slot 04",     "freq": "171 kHz", "url": "" },
+      { "name": "LW Slot 05",     "freq": "177 kHz", "url": "" },
+      { "name": "LW Slot 06",     "freq": "183 kHz", "url": "" },
+      { "name": "LW Slot 07",     "freq": "189 kHz", "url": "" },
+      { "name": "LW Slot 08",     "freq": "207 kHz", "url": "" },
+      { "name": "LW Slot 09",     "freq": "216 kHz", "url": "" },
+      { "name": "LW Slot 10",     "freq": "225 kHz", "url": "" },
+      { "name": "LW Slot 11",     "freq": "234 kHz", "url": "" },
+      { "name": "LW Slot 12",     "freq": "243 kHz", "url": "" },
+      { "name": "LW Slot 13",     "freq": "252 kHz", "url": "" },
+      { "name": "LW Slot 14",     "freq": "261 kHz", "url": "" },
+      { "name": "LW Slot 15",     "freq": "270 kHz", "url": "" },
+      { "name": "LW Slot 16",     "freq": "279 kHz", "url": "" },
+      { "name": "LW Slot 17",     "freq": "288 kHz", "url": "" },
+      { "name": "LW Slot 18",     "freq": "297 kHz", "url": "" },
+      { "name": "LW Slot 19",     "freq": "306 kHz", "url": "" },
+      { "name": "LW Slot 20",     "freq": "315 kHz", "url": "" }
+    ]
+  }
+}
