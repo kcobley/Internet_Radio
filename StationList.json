@@ -1,7 +1,7 @@
 {
   "header": {
     "date": "2026-12-30",
-    "version": "1.01"
+    "version": "1.02"
   },
   "bands": {
     "FM": [
@@ -27,7 +27,7 @@
       { "name": "FM Slot 20",       "freq": "107.8 MHz", "url": "" }
     ],
     "MW": [
-      { "name": "MW Slot 01", "freq": "558 kHz",  "url": "" },
+      { "name": "TFS Portugal", "freq": "558 kHz",  "url": "https://tsfdirecto.tsf.pt/tsfdirecto.mp3" },
       { "name": "MW Slot 02", "freq": "603 kHz",  "url": "" },
       { "name": "MW Slot 03", "freq": "648 kHz",  "url": "" },
       { "name": "MW Slot 04", "freq": "693 kHz",  "url": "" },
